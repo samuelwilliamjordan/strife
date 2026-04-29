@@ -1,0 +1,20 @@
+{
+  "name": "strife",
+  "version": "1.0.0",
+  "description": "<img src=\"/repo/icon.png\" height=\"90\" width=\"90\">",
+  "homepage": "https://github.com/samuelwilliamjordan/strife#readme",
+  "bugs": {
+    "url": "https://github.com/samuelwilliamjordan/strife/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samuelwilliamjordan/strife.git"
+  },
+  "license": "ISC",
+  "author": "Samuel Jordan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
